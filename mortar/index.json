@@ -1,0 +1,2825 @@
+{
+  "build": "data-20261220-01",
+  "built": "2026-12-20",
+  "maps": [
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "112658516F313EC2F4E27B44E3D1A2C525A4144CD95271F8978E477626F3E418",
+      "bounds": [
+        -200000,
+        200000,
+        -200000,
+        200000
+      ],
+      "boundsDeltaM": 0,
+      "cn": "巴士拉",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4000,
+      "height": {
+        "check": {
+          "medAbsM": 1.73,
+          "n": 309,
+          "p90AbsM": 12.6
+        },
+        "h": 4001,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.087813952,
+        "src": "squadcalc",
+        "w": 4001,
+        "zOff": 2
+      },
+      "height16": {
+        "bounds": [
+          -2000,
+          2000,
+          -2000,
+          2000
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.038,
+          "flags": {
+            "medAbsM": 1.95,
+            "n": 309,
+            "p90AbsM": 12.66
+          },
+          "maxErrMm": 0.22
+        },
+        "g2": {
+          "b": [
+            -2000,
+            2000,
+            -2000,
+            2000
+          ],
+          "cols": 2000,
+          "hmin": 0,
+          "mpu": 0.000683376821545739,
+          "res": 2,
+          "rows": 2000,
+          "tiles": [
+            {
+              "c": 2000,
+              "co": 0,
+              "f": "h16/2m/albasrah.heightmap16.png",
+              "r": 2000,
+              "ro": 0
+            }
+          ],
+          "zOff": 2
+        },
+        "hmin": 0,
+        "mpu": 0.000683376821545739,
+        "precMm": 0.68,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": 2
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "AlBasrah",
+      "layers": 16,
+      "name": "Al Basrah",
+      "slug": "albasrah",
+      "w": 4000,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "F42C001AF53DEED66665816407C4D3F66A926A68A06402C36D948F6A82ED24B6",
+      "bounds": [
+        -204000,
+        102000,
+        -204000,
+        102000
+      ],
+      "boundsDeltaM": 0,
+      "cn": "铁砧",
+      "grid": {
+        "cell": 300,
+        "cols": 11,
+        "rows": 11
+      },
+      "h": 3060,
+      "height": {
+        "check": {
+          "medAbsM": 2.79,
+          "n": 78,
+          "p90AbsM": 104.26
+        },
+        "h": 3061,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.226426712,
+        "src": "squadcalc",
+        "w": 3061,
+        "zOff": -71.5835
+      },
+      "height16": {
+        "bounds": [
+          -2040,
+          1020,
+          -2040,
+          1020
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.04,
+          "flags": {
+            "medAbsM": 2.67,
+            "n": 75,
+            "p90AbsM": 104.34
+          },
+          "maxErrMm": 0.2
+        },
+        "g2": {
+          "b": [
+            -2040,
+            1020,
+            -2040,
+            1020
+          ],
+          "cols": 1530,
+          "hmin": 0,
+          "mpu": 0.0017620755761685817,
+          "res": 2,
+          "rows": 1530,
+          "tiles": [
+            {
+              "c": 1530,
+              "co": 0,
+              "f": "h16/2m/anvil.heightmap16.png",
+              "r": 1530,
+              "ro": 0
+            }
+          ],
+          "zOff": -71.5835
+        },
+        "hmin": 0,
+        "mpu": 0.0017620755761685817,
+        "precMm": 1.76,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -71.5835
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Anvil",
+      "layers": 6,
+      "name": "Anvil",
+      "slug": "anvil",
+      "w": 3060,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "65E20D9AE5C97B8DB4D91176F3D29E72B7D154B9123898B0070808518934DF91",
+      "bounds": [
+        -195400,
+        195000,
+        -208000,
+        182500
+      ],
+      "boundsDeltaM": 0,
+      "cn": "贝拉亚山口",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 3905,
+      "height": {
+        "check": {
+          "medAbsM": 1.35,
+          "n": 77,
+          "p90AbsM": 4.13
+        },
+        "h": 3906,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.23553168,
+        "src": "inferred",
+        "w": 3905,
+        "zOff": -305.9218
+      },
+      "height16": {
+        "bounds": [
+          -1954,
+          1950,
+          -2080,
+          1825
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.074,
+          "flags": {
+            "medAbsM": 0.25,
+            "n": 77,
+            "p90AbsM": 2.65
+          },
+          "maxErrMm": 0.12
+        },
+        "g2": {
+          "b": [
+            -1954,
+            1950,
+            -2080,
+            1825
+          ],
+          "cols": 1952,
+          "hmin": 0,
+          "mpu": 0.002390558521630417,
+          "res": 2,
+          "rows": 1953,
+          "tiles": [
+            {
+              "c": 1952,
+              "co": 0,
+              "f": "h16/2m/belaya.heightmap16.png",
+              "r": 1953,
+              "ro": 0
+            }
+          ],
+          "zOff": -307.2
+        },
+        "hmin": 0,
+        "mpu": 0.002390558521630417,
+        "precMm": 2.39,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -307.2
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Belaya",
+      "layers": 8,
+      "name": "Belaya Pass",
+      "slug": "belaya",
+      "w": 3904,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "inferred",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "A3C4ABF549C5E176D3CA978CE8BD887315544D38A04A3CCE0F35F677FEF9A600",
+      "bounds": [
+        -229999.515625,
+        229998.46875,
+        -212746.78125,
+        247251.0625
+      ],
+      "boundsDeltaM": 0.9951562500000364,
+      "cn": "黑色海岸",
+      "grid": {
+        "cell": 300,
+        "cols": 16,
+        "rows": 16
+      },
+      "h": 4599.9784375,
+      "height": {
+        "check": {
+          "medAbsM": 3.02,
+          "n": 102,
+          "p90AbsM": 13.25
+        },
+        "h": 4600,
+        "note": "官方 zOffset -31.0188 与旗点实测相差 -31.3 m，已按旗点校正",
+        "png": "height.png",
+        "scale": 0.358381824,
+        "src": "squadcalc",
+        "w": 4599,
+        "zOff": 0.3101
+      },
+      "height16": {
+        "bounds": [
+          -2299,
+          2299,
+          -2127,
+          2472
+        ],
+        "check": {
+          "boundsDeltaM": 1,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.044,
+          "flags": {
+            "medAbsM": 3.53,
+            "n": 102,
+            "p90AbsM": 12.12
+          },
+          "maxErrMm": 0.15
+        },
+        "g2": {
+          "b": [
+            -2299,
+            2299,
+            -2127,
+            2472
+          ],
+          "cols": 2299,
+          "hmin": 0,
+          "mpu": 0.0032464649121828806,
+          "res": 2,
+          "rows": 2300,
+          "tiles": [
+            {
+              "c": 2299,
+              "co": 0,
+              "f": "h16/2m/blackcoast.heightmap16.png",
+              "r": 2300,
+              "ro": 0
+            }
+          ],
+          "zOff": -31.0188
+        },
+        "hmin": 0,
+        "mpu": 0.0032464649121828806,
+        "precMm": 3.25,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -31.0188
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "BlackCoast",
+      "layers": 9,
+      "name": "Black Coast",
+      "slug": "blackcoast",
+      "w": 4599.97984375,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "BEF7DE1D5B6905B8C38345D814D64D1D81887DE09A17CACE214480D086D14E41",
+      "bounds": [
+        -246400,
+        159990,
+        -266400,
+        140000
+      ],
+      "boundsDeltaM": 0.09999999999990905,
+      "cn": "乔拉",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4064,
+      "height": {
+        "check": {
+          "medAbsM": 0.59,
+          "n": 81,
+          "p90AbsM": 6.47
+        },
+        "h": 4065,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.982942589,
+        "src": "squadcalc",
+        "w": 4065,
+        "zOff": -793.5477
+      },
+      "height16": {
+        "bounds": [
+          -2464,
+          1600,
+          -2664,
+          1400
+        ],
+        "check": {
+          "boundsDeltaM": 0.1,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.061,
+          "flags": {
+            "medAbsM": 0.72,
+            "n": 81,
+            "p90AbsM": 6.5
+          },
+          "maxErrMm": 0.22
+        },
+        "g2": {
+          "b": [
+            -2464,
+            1600,
+            -2664,
+            1400
+          ],
+          "cols": 2032,
+          "hmin": 0,
+          "mpu": 0.007649358661706149,
+          "res": 2,
+          "rows": 2032,
+          "tiles": [
+            {
+              "c": 2032,
+              "co": 0,
+              "f": "h16/2m/chora.heightmap16.png",
+              "r": 2032,
+              "ro": 0
+            }
+          ],
+          "zOff": -793.5477
+        },
+        "hmin": 0,
+        "mpu": 0.007649358661706149,
+        "precMm": 7.65,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -793.5477
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Chora",
+      "layers": 9,
+      "name": "Chora",
+      "slug": "chora",
+      "w": 4063.9,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "008AEA743A53248A0CD1BEC8BB3586211E75EFE6FB3C9E61BB247DB34D97F74C",
+      "bounds": [
+        -131500,
+        169000,
+        -154500,
+        146000
+      ],
+      "boundsDeltaM": 0,
+      "cn": "费卢杰",
+      "grid": {
+        "cell": 300,
+        "cols": 11,
+        "rows": 11
+      },
+      "h": 3005,
+      "height": {
+        "check": {
+          "medAbsM": 3.51,
+          "n": 182,
+          "p90AbsM": 12.44
+        },
+        "h": 3006,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.14797459,
+        "src": "squadcalc",
+        "w": 3006,
+        "zOff": -48.43
+      },
+      "height16": {
+        "bounds": [
+          -1315,
+          1690,
+          -1545,
+          1460
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.017,
+          "flags": {
+            "medAbsM": 3.4,
+            "n": 182,
+            "p90AbsM": 12.26
+          },
+          "maxErrMm": 1.14
+        },
+        "g2": {
+          "b": [
+            -1315,
+            1690,
+            -1545,
+            1460
+          ],
+          "cols": 1503,
+          "hmin": 0,
+          "mpu": 0.0011515532319847112,
+          "res": 2,
+          "rows": 1503,
+          "tiles": [
+            {
+              "c": 1503,
+              "co": 0,
+              "f": "h16/2m/fallujah.heightmap16.png",
+              "r": 1503,
+              "ro": 0
+            }
+          ],
+          "zOff": -48.43
+        },
+        "hmin": 0,
+        "mpu": 0.0011515532319847112,
+        "precMm": 1.15,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -48.43
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Fallujah",
+      "layers": 11,
+      "name": "Fallujah",
+      "slug": "fallujah",
+      "w": 3005,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "8D1EC81217A906183C087620781291E674EAA1715B2BE2E89C244D9EAB016F97",
+      "bounds": [
+        -132576.921875,
+        44805.078125,
+        -132576.921875,
+        44805.078125
+      ],
+      "boundsDeltaM": 0.23078125000006366,
+      "cn": "愚人之路",
+      "grid": {
+        "cell": 300,
+        "cols": 6,
+        "rows": 6
+      },
+      "h": 1773.82,
+      "height": {
+        "check": {
+          "medAbsM": 4.2,
+          "n": 57,
+          "p90AbsM": 12.67
+        },
+        "h": 1775,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.20168671,
+        "src": "squadcalc",
+        "w": 1775,
+        "zOff": -61.5903
+      },
+      "height16": {
+        "bounds": [
+          -1326,
+          448,
+          -1326,
+          448
+        ],
+        "check": {
+          "boundsDeltaM": 0.2,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.022,
+          "flags": {
+            "medAbsM": 3.62,
+            "n": 57,
+            "p90AbsM": 12.67
+          },
+          "maxErrMm": 0.07
+        },
+        "g2": {
+          "b": [
+            -1326,
+            448,
+            -1326,
+            448
+          ],
+          "cols": 887,
+          "hmin": 0,
+          "mpu": 0.0015695463779145827,
+          "res": 2,
+          "rows": 887,
+          "tiles": [
+            {
+              "c": 887,
+              "co": 0,
+              "f": "h16/2m/foolsroad.heightmap16.png",
+              "r": 887,
+              "ro": 0
+            }
+          ],
+          "zOff": -61.5903
+        },
+        "hmin": 0,
+        "mpu": 0.0015695463779145827,
+        "precMm": 1.57,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -61.5903
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "FoolsRoad",
+      "layers": 8,
+      "name": "Fool's Road",
+      "slug": "foolsroad",
+      "w": 1773.82,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "3CC3D77AE31EADD7FF19CA08E87E8A9FF9296AD04A4709D29DA0289BD4EBC767",
+      "bounds": [
+        -201657.890625,
+        201523.078125,
+        -201674.84375,
+        201503.078125
+      ],
+      "boundsDeltaM": 0.748437499999909,
+      "cn": "鹅湾",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4031.77921875,
+      "height": {
+        "check": {
+          "medAbsM": 3.03,
+          "n": 101,
+          "p90AbsM": 16.3
+        },
+        "h": 4032,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.274412178,
+        "src": "squadcalc",
+        "w": 4032,
+        "zOff": -245
+      },
+      "height16": {
+        "bounds": [
+          -2016,
+          2015,
+          -2016,
+          2015
+        ],
+        "check": {
+          "boundsDeltaM": 0.7,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.013,
+          "flags": {
+            "medAbsM": 3.17,
+            "n": 101,
+            "p90AbsM": 16.25
+          },
+          "maxErrMm": 0.03
+        },
+        "g2": {
+          "b": [
+            -2016,
+            2015,
+            -2016,
+            2015
+          ],
+          "cols": 2016,
+          "hmin": 0,
+          "mpu": 0.002135503328172327,
+          "res": 2,
+          "rows": 2016,
+          "tiles": [
+            {
+              "c": 2016,
+              "co": 0,
+              "f": "h16/2m/goosebay.heightmap16.png",
+              "r": 2016,
+              "ro": 0
+            }
+          ],
+          "zOff": -245
+        },
+        "hmin": 0,
+        "mpu": 0.002135503328172327,
+        "precMm": 2.14,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -245
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "GooseBay",
+      "layers": 7,
+      "name": "Goose Bay",
+      "slug": "goosebay",
+      "w": 4031.8096875,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "74932E217B85102BB8DAF863057DE4D93C29EE9E1156B80E306F88B13A5CF794",
+      "bounds": [
+        -203199,
+        203201,
+        -203200,
+        203200
+      ],
+      "boundsDeltaM": 0.009999999999990905,
+      "cn": "戈罗多克",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4064,
+      "height": {
+        "check": {
+          "medAbsM": 2.63,
+          "n": 124,
+          "p90AbsM": 10.39
+        },
+        "h": 4065,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.173697718,
+        "src": "squadcalc",
+        "w": 4065,
+        "zOff": -62.8744
+      },
+      "height16": {
+        "bounds": [
+          -2032,
+          2032,
+          -2032,
+          2032
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.122,
+          "flags": {
+            "medAbsM": 2.44,
+            "n": 124,
+            "p90AbsM": 10.2
+          },
+          "maxErrMm": 0.1
+        },
+        "g2": {
+          "b": [
+            -2032,
+            2032,
+            -2032,
+            2032
+          ],
+          "cols": 2032,
+          "hmin": 0,
+          "mpu": 0.0013517332178120498,
+          "res": 2,
+          "rows": 2032,
+          "tiles": [
+            {
+              "c": 2032,
+              "co": 0,
+              "f": "h16/2m/gorodok.heightmap16.png",
+              "r": 2032,
+              "ro": 0
+            }
+          ],
+          "zOff": -62.8744
+        },
+        "hmin": 0,
+        "mpu": 0.0013517332178120498,
+        "precMm": 1.35,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -62.8744
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Gorodok",
+      "layers": 11,
+      "name": "Gorodok",
+      "slug": "gorodok",
+      "w": 4064,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "D2EC2D98BF78B1F6639213CAB7EB17B09373820FDF54AE0FE4D255C97BC01FDB",
+      "bounds": [
+        -201600,
+        201600,
+        -201600,
+        201600
+      ],
+      "boundsDeltaM": 0,
+      "cn": "哈留",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4032,
+      "height": {
+        "check": {
+          "medAbsM": 4.52,
+          "n": 208,
+          "p90AbsM": 17.08
+        },
+        "h": 4033,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.229927482,
+        "src": "squadcalc",
+        "w": 4033,
+        "zOff": -21.1422
+      },
+      "height16": {
+        "bounds": [
+          -2016,
+          2016,
+          -2016,
+          2016
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.037,
+          "flags": {
+            "medAbsM": 4.26,
+            "n": 206,
+            "p90AbsM": 17.33
+          },
+          "maxErrMm": 0.18
+        },
+        "g2": {
+          "b": [
+            -2016,
+            2016,
+            -2016,
+            2016
+          ],
+          "cols": 2016,
+          "hmin": 0,
+          "mpu": 0.0017893189262049483,
+          "res": 2,
+          "rows": 2016,
+          "tiles": [
+            {
+              "c": 2016,
+              "co": 0,
+              "f": "h16/2m/harju.heightmap16.png",
+              "r": 2016,
+              "ro": 0
+            }
+          ],
+          "zOff": -21.1422
+        },
+        "hmin": 0,
+        "mpu": 0.0017893189262049483,
+        "precMm": 1.79,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -21.1422
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Harju",
+      "layers": 14,
+      "name": "Harju",
+      "slug": "harju",
+      "w": 4032,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "0F80FCD485A91C08CDA9BB970FFAD960842BA73B9A823108240AB9686C8EBF02",
+      "bounds": [
+        -200400,
+        200400,
+        -200400,
+        200400
+      ],
+      "boundsDeltaM": 0,
+      "cn": "詹森训练场",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4008,
+      "height": {
+        "check": null,
+        "h": 4009,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.185722727,
+        "src": "squadcalc",
+        "w": 4009,
+        "zOff": -15.5078
+      },
+      "height16": {
+        "bounds": [
+          -2004,
+          2004,
+          -2004,
+          2004
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.103,
+          "maxErrMm": 0.09
+        },
+        "g2": {
+          "b": [
+            -2004,
+            2004,
+            -2004,
+            2004
+          ],
+          "cols": 2004,
+          "hmin": 0,
+          "mpu": 0.0014453130491625013,
+          "res": 2,
+          "rows": 2004,
+          "tiles": [
+            {
+              "c": 2004,
+              "co": 0,
+              "f": "h16/2m/jensen.heightmap16.png",
+              "r": 2004,
+              "ro": 0
+            }
+          ],
+          "zOff": -15.5078
+        },
+        "hmin": 0,
+        "mpu": 0.0014453130491625013,
+        "precMm": 1.45,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -15.5078
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "JensensRange",
+      "layers": 8,
+      "name": "Jensen's Range",
+      "slug": "jensen",
+      "w": 4008,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "20520563584792E55D2F54DD7834609EAB17C0C5FD22581BA000238227054876",
+      "bounds": [
+        -201600,
+        201600,
+        -201600,
+        201600
+      ],
+      "boundsDeltaM": 0,
+      "cn": "卡姆德什高地",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4032,
+      "height": {
+        "check": {
+          "medAbsM": 1.07,
+          "n": 61,
+          "p90AbsM": 10.2
+        },
+        "h": 4033,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.387570609,
+        "src": "squadcalc",
+        "w": 4033,
+        "zOff": 31.6808
+      },
+      "height16": {
+        "bounds": [
+          -2016,
+          2016,
+          -2016,
+          2016
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.077,
+          "flags": {
+            "medAbsM": 0.86,
+            "n": 60,
+            "p90AbsM": 13.34
+          },
+          "maxErrMm": 0.2
+        },
+        "g2": {
+          "b": [
+            -2016,
+            2016,
+            -2016,
+            2016
+          ],
+          "cols": 2016,
+          "hmin": 0,
+          "mpu": 0.0030161136869040366,
+          "res": 2,
+          "rows": 2016,
+          "tiles": [
+            {
+              "c": 2016,
+              "co": 0,
+              "f": "h16/2m/kamdesh.heightmap16.png",
+              "r": 2016,
+              "ro": 0
+            }
+          ],
+          "zOff": 31.6808
+        },
+        "hmin": 0,
+        "mpu": 0.0030161136869040366,
+        "precMm": 3.02,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": 31.6808
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Kamdesh",
+      "layers": 6,
+      "name": "Kamdesh Highlands",
+      "slug": "kamdesh",
+      "w": 4032,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "38B1A52BBE529517784B232F5E6DEA850D309DDCAD6871E19D537AD79EF13E28",
+      "bounds": [
+        -230000,
+        231700,
+        -230000,
+        231700
+      ],
+      "boundsDeltaM": 0,
+      "cn": "科哈特",
+      "grid": {
+        "cell": 300,
+        "cols": 16,
+        "rows": 16
+      },
+      "h": 4617,
+      "height": {
+        "check": {
+          "medAbsM": 3.09,
+          "n": 131,
+          "p90AbsM": 13.08
+        },
+        "h": 4618,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.750167993,
+        "src": "squadcalc",
+        "w": 4618,
+        "zOff": 9.4085
+      },
+      "height16": {
+        "bounds": [
+          -2300,
+          2317,
+          -2300,
+          2317
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.018,
+          "flags": {
+            "medAbsM": 2.98,
+            "n": 131,
+            "p90AbsM": 13.38
+          },
+          "maxErrMm": 0.13
+        },
+        "g2": {
+          "b": [
+            -2300,
+            2317,
+            -2300,
+            2317
+          ],
+          "cols": 2309,
+          "hmin": 0,
+          "mpu": 0.005837883209235018,
+          "res": 2,
+          "rows": 2309,
+          "tiles": [
+            {
+              "c": 2309,
+              "co": 0,
+              "f": "h16/2m/kohat.heightmap16.png",
+              "r": 2309,
+              "ro": 0
+            }
+          ],
+          "zOff": 9.4085
+        },
+        "hmin": 0,
+        "mpu": 0.005837883209235018,
+        "precMm": 5.84,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": 9.4085
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Kohat",
+      "layers": 8,
+      "name": "Kohat Toi",
+      "slug": "kohat",
+      "w": 4617,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "21EF49CC7D7E1281856DC6F314AAF4C4C5887D774CEAAA01AC251C2C53775DA8",
+      "bounds": [
+        -107634.9375,
+        142013.671875,
+        -107566.75,
+        142013.671875
+      ],
+      "boundsDeltaM": 0.3493750000000091,
+      "cn": "科坎",
+      "grid": {
+        "cell": 300,
+        "cols": 9,
+        "rows": 9
+      },
+      "h": 2495.80421875,
+      "height": {
+        "check": {
+          "medAbsM": 0.12,
+          "n": 60,
+          "p90AbsM": 4.45
+        },
+        "h": 2497,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.174065564,
+        "src": "squadcalc",
+        "w": 2497,
+        "zOff": -255
+      },
+      "height16": {
+        "bounds": [
+          -1076,
+          1420,
+          -1076,
+          1420
+        ],
+        "check": {
+          "boundsDeltaM": 0.3,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.047,
+          "flags": {
+            "medAbsM": 0.61,
+            "n": 60,
+            "p90AbsM": 4.2
+          },
+          "maxErrMm": 0.09
+        },
+        "g2": {
+          "b": [
+            -1076,
+            1420,
+            -1076,
+            1420
+          ],
+          "cols": 1248,
+          "hmin": 0,
+          "mpu": 0.0013545958261887265,
+          "res": 2,
+          "rows": 1248,
+          "tiles": [
+            {
+              "c": 1248,
+              "co": 0,
+              "f": "h16/2m/kokan.heightmap16.png",
+              "r": 1248,
+              "ro": 0
+            }
+          ],
+          "zOff": -255
+        },
+        "hmin": 0,
+        "mpu": 0.0013545958261887265,
+        "precMm": 1.35,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -255
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Kokan",
+      "layers": 7,
+      "name": "Kokan",
+      "slug": "kokan",
+      "w": 2496.48609375,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "377F8C7E5D89A1E25B115863FC098BA0FA024B9B31601804C7EF138AC9F0BD8B",
+      "bounds": [
+        -216700,
+        216700,
+        -216700,
+        216700
+      ],
+      "boundsDeltaM": 0,
+      "cn": "拉什卡山谷",
+      "grid": {
+        "cell": 300,
+        "cols": 15,
+        "rows": 15
+      },
+      "h": 4334,
+      "height": {
+        "check": {
+          "medAbsM": 3.02,
+          "n": 99,
+          "p90AbsM": 9.98
+        },
+        "h": 4335,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.321048558,
+        "src": "squadcalc",
+        "w": 4335,
+        "zOff": 1.9652
+      },
+      "height16": {
+        "bounds": [
+          -2167,
+          2167,
+          -2167,
+          2167
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.286,
+          "flags": {
+            "medAbsM": 3.01,
+            "n": 99,
+            "p90AbsM": 9.86
+          },
+          "maxErrMm": 0.24
+        },
+        "g2": {
+          "b": [
+            -2167,
+            2167,
+            -2167,
+            2167
+          ],
+          "cols": 2167,
+          "hmin": 0,
+          "mpu": 0.0024984323586165857,
+          "res": 2,
+          "rows": 2167,
+          "tiles": [
+            {
+              "c": 2167,
+              "co": 0,
+              "f": "h16/2m/lashkar.heightmap16.png",
+              "r": 2167,
+              "ro": 0
+            }
+          ],
+          "zOff": 1.9652
+        },
+        "hmin": 0,
+        "mpu": 0.0024984323586165857,
+        "precMm": 2.5,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": 1.9652
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Lashkar",
+      "layers": 8,
+      "name": "Lashkar Valley",
+      "slug": "lashkar",
+      "w": 4334,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "371E0CAA1FB4AEF1227C39CE8771856D0D29A3BD4D8AA9FA32428CA1DD24A652",
+      "bounds": [
+        -88145.140625,
+        87978.328125,
+        -113238.7578125,
+        62921.7109375
+      ],
+      "boundsDeltaM": 0.4514062499999909,
+      "cn": "洛加尔山谷",
+      "grid": {
+        "cell": 300,
+        "cols": 6,
+        "rows": 6
+      },
+      "h": 1761.6046875,
+      "height": {
+        "check": {
+          "medAbsM": 0.14,
+          "n": 56,
+          "p90AbsM": 5.09
+        },
+        "h": 1762,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.248098348,
+        "src": "squadcalc",
+        "w": 1762,
+        "zOff": 4.1729
+      },
+      "height16": {
+        "bounds": [
+          -881,
+          880,
+          -1132,
+          629
+        ],
+        "check": {
+          "boundsDeltaM": 0.5,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.035,
+          "flags": {
+            "medAbsM": 0.25,
+            "n": 56,
+            "p90AbsM": 5.07
+          },
+          "maxErrMm": 0.33
+        },
+        "g2": {
+          "b": [
+            -881,
+            880,
+            -1132,
+            629
+          ],
+          "cols": 881,
+          "hmin": 0,
+          "mpu": 0.0019307264464058413,
+          "res": 2,
+          "rows": 881,
+          "tiles": [
+            {
+              "c": 881,
+              "co": 0,
+              "f": "h16/2m/logar.heightmap16.png",
+              "r": 881,
+              "ro": 0
+            }
+          ],
+          "zOff": 4.1729
+        },
+        "hmin": 0,
+        "mpu": 0.0019307264464058413,
+        "precMm": 1.93,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": 4.1729
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Logar",
+      "layers": 6,
+      "name": "Logar Valley",
+      "slug": "logar",
+      "w": 1761.2346875,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "A6FAD76ABBD1C73C2421A14A042683F8FA8F2F5BAA0FA627B1133F2A7C76BA7B",
+      "bounds": [
+        -201657.890625,
+        201523.078125,
+        -201674.84375,
+        201503.078125
+      ],
+      "boundsDeltaM": 0.748437499999909,
+      "cn": "马尼夸根",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4031.77921875,
+      "height": {
+        "check": {
+          "medAbsM": 3.06,
+          "n": 152,
+          "p90AbsM": 14.66
+        },
+        "h": 4032,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.403959641,
+        "src": "squadcalc",
+        "w": 4032,
+        "zOff": 38
+      },
+      "height16": {
+        "bounds": [
+          -2016,
+          2015,
+          -2016,
+          2015
+        ],
+        "check": {
+          "boundsDeltaM": 0.7,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.015,
+          "flags": {
+            "medAbsM": 3.12,
+            "n": 152,
+            "p90AbsM": 14.66
+          },
+          "maxErrMm": 0.09
+        },
+        "g2": {
+          "b": [
+            -2016,
+            2015,
+            -2016,
+            2015
+          ],
+          "cols": 2016,
+          "hmin": 0,
+          "mpu": 0.0031436547913692276,
+          "res": 2,
+          "rows": 2016,
+          "tiles": [
+            {
+              "c": 2016,
+              "co": 0,
+              "f": "h16/2m/manicouagan.heightmap16.png",
+              "r": 2016,
+              "ro": 0
+            }
+          ],
+          "zOff": 38
+        },
+        "hmin": 0,
+        "mpu": 0.0031436547913692276,
+        "precMm": 3.14,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": 38
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Manicouagan",
+      "layers": 12,
+      "name": "Manicouagan",
+      "slug": "manicouagan",
+      "w": 4031.8096875,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "CE36E0C740FAADBC394DD90E282D526DDFCBE477A5E8AD4659ABC99B294451F2",
+      "bounds": [
+        -120000,
+        120000,
+        -110000,
+        130000
+      ],
+      "boundsDeltaM": 0,
+      "cn": "梅斯蒂亚",
+      "grid": {
+        "cell": 300,
+        "cols": 8,
+        "rows": 8
+      },
+      "h": 2400,
+      "height": {
+        "check": {
+          "medAbsM": 3.37,
+          "n": 45,
+          "p90AbsM": 22.53
+        },
+        "h": 2401,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.493831859,
+        "src": "squadcalc",
+        "w": 2401,
+        "zOff": -153.9385
+      },
+      "height16": {
+        "bounds": [
+          -1200,
+          1200,
+          -1100,
+          1300
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.129,
+          "flags": {
+            "medAbsM": 3.82,
+            "n": 44,
+            "p90AbsM": 22.45
+          },
+          "maxErrMm": 0.19
+        },
+        "g2": {
+          "b": [
+            -1200,
+            1200,
+            -1100,
+            1300
+          ],
+          "cols": 1200,
+          "hmin": 0,
+          "mpu": 0.003843049489899744,
+          "res": 2,
+          "rows": 1200,
+          "tiles": [
+            {
+              "c": 1200,
+              "co": 0,
+              "f": "h16/2m/mestia.heightmap16.png",
+              "r": 1200,
+              "ro": 0
+            }
+          ],
+          "zOff": -153.9385
+        },
+        "hmin": 0,
+        "mpu": 0.003843049489899744,
+        "precMm": 3.84,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -153.9385
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Mestia",
+      "layers": 6,
+      "name": "Mestia",
+      "slug": "mestia",
+      "w": 2400,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "ADCEEE196BDF14F2984212FAC3C34D71568F937DEF4B060E7670629F7F6DE07E",
+      "bounds": [
+        -93500,
+        182000,
+        -114000,
+        161500
+      ],
+      "boundsDeltaM": 0,
+      "cn": "穆塔哈",
+      "grid": {
+        "cell": 300,
+        "cols": 10,
+        "rows": 10
+      },
+      "h": 2755,
+      "height": {
+        "check": {
+          "medAbsM": 0.86,
+          "n": 131,
+          "p90AbsM": 5.81
+        },
+        "h": 2756,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.112586966,
+        "src": "squadcalc",
+        "w": 2756,
+        "zOff": -8.7821
+      },
+      "height16": {
+        "bounds": [
+          -935,
+          1820,
+          -1140,
+          1615
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.012,
+          "flags": {
+            "medAbsM": 0.88,
+            "n": 131,
+            "p90AbsM": 4.97
+          },
+          "maxErrMm": 0.07
+        },
+        "g2": {
+          "b": [
+            -935,
+            1820,
+            -1140,
+            1615
+          ],
+          "cols": 1378,
+          "hmin": 0,
+          "mpu": 0.0008761631571895914,
+          "res": 2,
+          "rows": 1378,
+          "tiles": [
+            {
+              "c": 1378,
+              "co": 0,
+              "f": "h16/2m/mutaha.heightmap16.png",
+              "r": 1378,
+              "ro": 0
+            }
+          ],
+          "zOff": -8.7821
+        },
+        "hmin": 0,
+        "mpu": 0.0008761631571895914,
+        "precMm": 0.88,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -8.7821
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Mutaha",
+      "layers": 8,
+      "name": "Mutaha",
+      "slug": "mutaha",
+      "w": 2755,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "3CB0B784170DAB710F1B80D6D377D3D44A8B1CC4641FD729D1C92E9819CCF0AE",
+      "bounds": [
+        -138970.6875,
+        141029.375,
+        -140207.4375,
+        139792.515625
+      ],
+      "boundsDeltaM": 0.2937500000000455,
+      "cn": "纳尔瓦",
+      "grid": {
+        "cell": 300,
+        "cols": 10,
+        "rows": 10
+      },
+      "h": 2799.99953125,
+      "height": {
+        "check": {
+          "medAbsM": 0.9,
+          "n": 129,
+          "p90AbsM": 10.46
+        },
+        "h": 2801,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.205154741,
+        "src": "squadcalc",
+        "w": 2801,
+        "zOff": -17.9298
+      },
+      "height16": {
+        "bounds": [
+          -1390,
+          1410,
+          -1402,
+          1398
+        ],
+        "check": {
+          "boundsDeltaM": 0.3,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.051,
+          "flags": {
+            "medAbsM": 1.47,
+            "n": 128,
+            "p90AbsM": 9.25
+          },
+          "maxErrMm": 0.1
+        },
+        "g2": {
+          "b": [
+            -1390,
+            1410,
+            -1402,
+            1398
+          ],
+          "cols": 1400,
+          "hmin": 0,
+          "mpu": 0.0015965349469669566,
+          "res": 2,
+          "rows": 1400,
+          "tiles": [
+            {
+              "c": 1400,
+              "co": 0,
+              "f": "h16/2m/narva.heightmap16.png",
+              "r": 1400,
+              "ro": 0
+            }
+          ],
+          "zOff": -17.9298
+        },
+        "hmin": 0,
+        "mpu": 0.0015965349469669566,
+        "precMm": 1.6,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -17.9298
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Narva",
+      "layers": 9,
+      "name": "Narva",
+      "slug": "narva",
+      "w": 2800.000625,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [
+        "OskilRiver",
+        "Oskil River"
+      ],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "67D332CAD7BFE130DDD8054CB94A854827E5C9CA4B854F3186A6C5075308C832",
+      "bounds": [
+        -170000,
+        170000,
+        -180000,
+        160000
+      ],
+      "cn": "奥斯基尔河",
+      "fix": "squad.wiki：资源包里这张图的边界是叶霍里夫卡的占位值，已换成奥斯基尔河自己的（3.4 × 3.4 公里）",
+      "grid": {
+        "cell": 300,
+        "cols": 22,
+        "rows": 22
+      },
+      "h": 3400,
+      "height": {
+        "check": {
+          "medAbsM": 0.3387122500000004,
+          "n": 202,
+          "p90AbsM": 7.075584499999998
+        },
+        "h": 4096,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.19902670991187002,
+        "src": "client-landscape",
+        "w": 4096,
+        "zOff": -23.105764389038086
+      },
+      "height16": {
+        "bounds": [
+          -3301.974,
+          3048.03,
+          -3301.995,
+          3048
+        ],
+        "g2": {
+          "b": [
+            -3301.974,
+            3048.03,
+            -3301.995,
+            3048
+          ],
+          "cols": 3175,
+          "hmin": 0,
+          "mpu": 0.0014386396581979096,
+          "res": 2,
+          "rows": 3175,
+          "tiles": [
+            {
+              "c": 3175,
+              "co": 0,
+              "f": "h16/2m/oskil.heightmap16.png",
+              "r": 3175,
+              "ro": 0
+            }
+          ],
+          "zOff": -15.8671875
+        },
+        "hmin": 0,
+        "mpu": 0.0014386396581979096,
+        "precMm": 1.4386396581979095,
+        "sem": "terrain-only",
+        "src": "Squad client Landscape heightmap",
+        "v": "20261212141334",
+        "zOff": -15.8671875
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Oskil",
+      "layers": 9,
+      "name": "Oskil River",
+      "slug": "oskil",
+      "w": 3400,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "client-landscape",
+        "surface": "中文社区 Oskil 客户端高度",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "810263758036557C6536D0C7D50EE9310B1A74A5544257FF6C7F58A1B204BF7E",
+      "bounds": [
+        -201600,
+        201600,
+        -201600,
+        201600
+      ],
+      "boundsDeltaM": 0,
+      "cn": "太平洋试验场",
+      "grid": {
+        "cell": 300,
+        "cols": 14,
+        "rows": 14
+      },
+      "h": 4032,
+      "height": {
+        "check": {
+          "medAbsM": 0.95,
+          "n": 10,
+          "p90AbsM": 4.23
+        },
+        "h": 4033,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.317704444,
+        "src": "squadcalc",
+        "w": 4033,
+        "zOff": -79.18
+      },
+      "height16": {
+        "bounds": [
+          -2016,
+          2016,
+          -2016,
+          2016
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.022,
+          "flags": {
+            "medAbsM": 0.23,
+            "n": 9,
+            "p90AbsM": 2.5
+          },
+          "maxErrMm": 0.12
+        },
+        "g2": {
+          "b": [
+            -2016,
+            2016,
+            -2016,
+            2016
+          ],
+          "cols": 2016,
+          "hmin": 0,
+          "mpu": 0.002472408123138425,
+          "res": 2,
+          "rows": 2016,
+          "tiles": [
+            {
+              "c": 2016,
+              "co": 0,
+              "f": "h16/2m/pacific.heightmap16.png",
+              "r": 2016,
+              "ro": 0
+            }
+          ],
+          "zOff": -79.18
+        },
+        "hmin": 0,
+        "mpu": 0.002472408123138425,
+        "precMm": 2.47,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -79.18
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "PacificProvingGrounds",
+      "layers": 5,
+      "name": "Pacific Proving Grounds",
+      "slug": "pacific",
+      "w": 4032,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "39D89414CB4D302AA822D8EB593FECF78FFB22DC5E29C74713AEF2420E0358E7",
+      "bounds": [
+        -230000,
+        230000,
+        -205000,
+        255000
+      ],
+      "boundsDeltaM": 0,
+      "cn": "三仙群岛",
+      "grid": {
+        "cell": 300,
+        "cols": 16,
+        "rows": 16
+      },
+      "h": 4600,
+      "height": {
+        "check": {
+          "medAbsM": 2.05,
+          "n": 194,
+          "p90AbsM": 12.95
+        },
+        "h": 4601,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.233953671,
+        "src": "squadcalc",
+        "w": 4601,
+        "zOff": 0
+      },
+      "height16": {
+        "bounds": [
+          -2300,
+          2300,
+          -2050,
+          2550
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0,
+          "flags": {
+            "medAbsM": 2.13,
+            "n": 193,
+            "p90AbsM": 13.41
+          },
+          "maxErrMm": 0.89
+        },
+        "g2": {
+          "b": [
+            -2300,
+            2300,
+            -2050,
+            2550
+          ],
+          "cols": 2300,
+          "hmin": 0,
+          "mpu": 0.001820650034332799,
+          "res": 2,
+          "rows": 2300,
+          "tiles": [
+            {
+              "c": 2300,
+              "co": 0,
+              "f": "h16/2m/sanxian.heightmap16.png",
+              "r": 2300,
+              "ro": 0
+            }
+          ],
+          "zOff": 0
+        },
+        "hmin": 0,
+        "mpu": 0.001820650034332799,
+        "precMm": 1.82,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": 0
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Sanxian",
+      "layers": 11,
+      "name": "Sanxian Islands",
+      "slug": "sanxian",
+      "w": 4600,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "935AEDDA8FF242D5DAF0F1041136674E71F3025463F92A5EB707E818281AB8F5",
+      "bounds": [
+        -360150,
+        324850,
+        -329300,
+        357608
+      ],
+      "boundsDeltaM": 10.5,
+      "cn": "斯科尔波",
+      "grid": {
+        "cell": 300,
+        "cols": 23,
+        "rows": 23
+      },
+      "h": 6869.08,
+      "height": {
+        "check": {
+          "medAbsM": 4.63,
+          "n": 90,
+          "p90AbsM": 25.91
+        },
+        "h": 6870,
+        "note": "",
+        "png": "height.png",
+        "scale": 2.086916336,
+        "src": "squadcalc",
+        "w": 6850,
+        "zOff": -360.7172
+      },
+      "height16": {
+        "bounds": [
+          -3611,
+          3238,
+          -3293,
+          3576
+        ],
+        "check": {
+          "boundsDeltaM": 10.5,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.039,
+          "flags": {
+            "medAbsM": 4.12,
+            "n": 90,
+            "p90AbsM": 24.15
+          },
+          "maxErrMm": 0.13
+        },
+        "g2": {
+          "b": [
+            -3611,
+            3238,
+            -3293,
+            3576
+          ],
+          "cols": 3425,
+          "hmin": 0,
+          "mpu": 0.016240594138100462,
+          "res": 2,
+          "rows": 3435,
+          "tiles": [
+            {
+              "c": 3425,
+              "co": 0,
+              "f": "h16/2m/skorpo.heightmap16.png",
+              "r": 3435,
+              "ro": 0
+            }
+          ],
+          "zOff": -360.7172
+        },
+        "hmin": 0,
+        "mpu": 0.016240594138100462,
+        "precMm": 16.24,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -360.7172
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Skorpo",
+      "layers": 5,
+      "name": "Skorpo",
+      "slug": "skorpo",
+      "w": 6850,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "5A9F89A86317D84B5F22B3B563C00EEBFD304D17B95A10DFB864A56FEE1A25CF",
+      "bounds": [
+        -63973.92578125,
+        66033.578125,
+        -44728.078125,
+        85297.234375
+      ],
+      "boundsDeltaM": 0.33578124999996817,
+      "cn": "苏马里",
+      "grid": {
+        "cell": 300,
+        "cols": 5,
+        "rows": 5
+      },
+      "h": 1300.253125,
+      "height": {
+        "check": {
+          "medAbsM": 1.2,
+          "n": 51,
+          "p90AbsM": 3.83
+        },
+        "h": 1301,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.267739565,
+        "src": "squadcalc",
+        "w": 1301,
+        "zOff": -138.0639
+      },
+      "height16": {
+        "bounds": [
+          -640,
+          660,
+          -447,
+          853
+        ],
+        "check": {
+          "boundsDeltaM": 0.3,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.149,
+          "flags": {
+            "medAbsM": 1.01,
+            "n": 51,
+            "p90AbsM": 3.6
+          },
+          "maxErrMm": 0.21
+        },
+        "g2": {
+          "b": [
+            -640,
+            660,
+            -447,
+            853
+          ],
+          "cols": 650,
+          "hmin": 0,
+          "mpu": 0.0020835763868596448,
+          "res": 2,
+          "rows": 650,
+          "tiles": [
+            {
+              "c": 650,
+              "co": 0,
+              "f": "h16/2m/sumari.heightmap16.png",
+              "r": 650,
+              "ro": 0
+            }
+          ],
+          "zOff": -138.0639
+        },
+        "hmin": 0,
+        "mpu": 0.0020835763868596448,
+        "precMm": 2.08,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -138.0639
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Sumari",
+      "layers": 9,
+      "name": "Sumari Bala",
+      "slug": "sumari",
+      "w": 1300.0750390625,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "BA6C53FBB36445676EDAF3932DB5DDA3E8B51387BE8322FD8CE0771408AB8A39",
+      "bounds": [
+        -234000.015625,
+        234000,
+        -234000,
+        234000
+      ],
+      "boundsDeltaM": 0.00015625000014551915,
+      "cn": "塔利尔郊区",
+      "grid": {
+        "cell": 300,
+        "cols": 16,
+        "rows": 16
+      },
+      "h": 4680,
+      "height": {
+        "check": {
+          "medAbsM": 1.68,
+          "n": 99,
+          "p90AbsM": 15.15
+        },
+        "h": 4681,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.152035884,
+        "src": "squadcalc",
+        "w": 4681,
+        "zOff": -83.457
+      },
+      "height16": {
+        "bounds": [
+          -2340,
+          2340,
+          -2340,
+          2340
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.009,
+          "flags": {
+            "medAbsM": 1.67,
+            "n": 99,
+            "p90AbsM": 15.11
+          },
+          "maxErrMm": 0.09
+        },
+        "g2": {
+          "b": [
+            -2340,
+            2340,
+            -2340,
+            2340
+          ],
+          "cols": 2340,
+          "hmin": 0,
+          "mpu": 0.0011831586332171347,
+          "res": 2,
+          "rows": 2340,
+          "tiles": [
+            {
+              "c": 2340,
+              "co": 0,
+              "f": "h16/2m/tallil.heightmap16.png",
+              "r": 2340,
+              "ro": 0
+            }
+          ],
+          "zOff": -83.457
+        },
+        "hmin": 0,
+        "mpu": 0.0011831586332171347,
+        "precMm": 1.18,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -83.457
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Tallil",
+      "layers": 9,
+      "name": "Tallil Outskirts",
+      "slug": "tallil",
+      "w": 4680.00015625,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    },
+    {
+      "alias": [],
+      "baseSource": "SquadCalc API basemap.webp",
+      "baseSourceSha256": "D59DC7AE0B813578022C71AC4AFF6474D5A69560B527C0E4C9033CBB89DF4385",
+      "bounds": [
+        -330197.40625,
+        304803,
+        -330199.5,
+        304800
+      ],
+      "boundsDeltaM": 0.03000000000020009,
+      "cn": "叶霍里夫卡",
+      "grid": {
+        "cell": 300,
+        "cols": 22,
+        "rows": 22
+      },
+      "h": 6349.995,
+      "height": {
+        "check": {
+          "medAbsM": 1.6,
+          "n": 148,
+          "p90AbsM": 11.17
+        },
+        "h": 6351,
+        "note": "",
+        "png": "height.png",
+        "scale": 0.485970247,
+        "src": "squadcalc",
+        "w": 6351,
+        "zOff": -65.4916
+      },
+      "height16": {
+        "bounds": [
+          -3302,
+          3048,
+          -3302,
+          3048
+        ],
+        "check": {
+          "boundsDeltaM": 0,
+          "cases": 6,
+          "fineVsCoarseMedM": 0.027,
+          "flags": {
+            "medAbsM": 1.7,
+            "n": 148,
+            "p90AbsM": 12.34
+          },
+          "maxErrMm": 0.08
+        },
+        "g2": {
+          "b": [
+            -3302,
+            3048,
+            -3302,
+            3048
+          ],
+          "cols": 3175,
+          "hmin": 0,
+          "mpu": 0.003781869626246901,
+          "res": 2,
+          "rows": 3175,
+          "tiles": [
+            {
+              "c": 1588,
+              "co": 0,
+              "f": "h16/2m/yehorivka_t00.heightmap16.png",
+              "r": 1588,
+              "ro": 0
+            },
+            {
+              "c": 1587,
+              "co": 1588,
+              "f": "h16/2m/yehorivka_t01.heightmap16.png",
+              "r": 1588,
+              "ro": 0
+            },
+            {
+              "c": 1588,
+              "co": 0,
+              "f": "h16/2m/yehorivka_t10.heightmap16.png",
+              "r": 1587,
+              "ro": 1588
+            },
+            {
+              "c": 1587,
+              "co": 1588,
+              "f": "h16/2m/yehorivka_t11.heightmap16.png",
+              "r": 1587,
+              "ro": 1588
+            }
+          ],
+          "zOff": -65.4916
+        },
+        "hmin": 0,
+        "mpu": 0.003781869626246901,
+        "precMm": 3.78,
+        "sem": "topmost",
+        "src": "SquadHeight v1.3.0",
+        "v": "20261115000940",
+        "zOff": -65.4916
+      },
+      "img": {
+        "base": "basemap.webp",
+        "prev": "prev.webp",
+        "px": [
+          4096,
+          4096
+        ],
+        "terrain": "terrain.webp",
+        "topo": "topo.webp"
+      },
+      "key": "Yehorivka",
+      "layers": 11,
+      "name": "Yehorivka",
+      "slug": "yehorivka",
+      "w": 6350.0040625,
+      "dataSource": {
+        "basemap": "SquadCalc",
+        "terrain": "SquadCalc",
+        "surface": "SquadHeight v1.3.0",
+        "rollX": 0,
+        "rollY": 0
+      }
+    }
+  ],
+  "merged": {
+    "at": "2026-12-12 18:37:25",
+    "kept": 26
+  },
+  "source": "SquadCalc basemap and terrain + SquadHeight v1.3.0 surface data",
+  "v": 1,
+  "dataVersion": "2026.12.20.01"
+}

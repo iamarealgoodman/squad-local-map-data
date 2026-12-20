@@ -1,0 +1,472 @@
+{
+  "schema": 1,
+  "dataVersion": "2026.12.20.01",
+  "generated": "2026-12-20",
+  "source": "SquadCalc + SquadHeight v1.3.0 + Oskil client surface",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 67,
+      "sha256": "5B37596D2009E960E8EDA5B4C639BAE45368FE97AAD69432CAB96728DCE96989"
+    },
+    {
+      "path": "mortar/index.json",
+      "size": 65939,
+      "sha256": "50E81257D4A1C2114C73906F6475FD1B22414423978582F6F5A96FC4C14F81DD"
+    },
+    {
+      "path": "mortar/weapons.json",
+      "size": 13209,
+      "sha256": "5E0CCA842E52587B592E1D235E24F1598294E74B854641FCB794456A8B192145"
+    },
+    {
+      "path": "mortar/albasrah/basemap.webp",
+      "size": 2795178,
+      "sha256": "112658516F313EC2F4E27B44E3D1A2C525A4144CD95271F8978E477626F3E418"
+    },
+    {
+      "path": "mortar/albasrah/height.png",
+      "size": 4306570,
+      "sha256": "18DA6B159B060071AA612AB10B97903F215BF00F095C02B287267644538E1253"
+    },
+    {
+      "path": "mortar/anvil/basemap.webp",
+      "size": 2343716,
+      "sha256": "F42C001AF53DEED66665816407C4D3F66A926A68A06402C36D948F6A82ED24B6"
+    },
+    {
+      "path": "mortar/anvil/height.png",
+      "size": 2436567,
+      "sha256": "BE4B0C390C43DE00D9171DA8EC418AFCC096E1C7E4702A57679245E48E8961F3"
+    },
+    {
+      "path": "mortar/belaya/basemap.webp",
+      "size": 1538992,
+      "sha256": "65E20D9AE5C97B8DB4D91176F3D29E72B7D154B9123898B0070808518934DF91"
+    },
+    {
+      "path": "mortar/belaya/height.png",
+      "size": 2987579,
+      "sha256": "9C9AAB134876F79C91EE42EE38168EF9751EFD667EA39A65DB9BFE81A10DA8E0"
+    },
+    {
+      "path": "mortar/blackcoast/basemap.webp",
+      "size": 3863404,
+      "sha256": "A3C4ABF549C5E176D3CA978CE8BD887315544D38A04A3CCE0F35F677FEF9A600"
+    },
+    {
+      "path": "mortar/blackcoast/height.png",
+      "size": 3287451,
+      "sha256": "DEAE64142291C531423B3C73B0AB3A1E01C95DBF3295D258C6731796FB5CC132"
+    },
+    {
+      "path": "mortar/chora/basemap.webp",
+      "size": 3614440,
+      "sha256": "BEF7DE1D5B6905B8C38345D814D64D1D81887DE09A17CACE214480D086D14E41"
+    },
+    {
+      "path": "mortar/chora/height.png",
+      "size": 1342626,
+      "sha256": "25C2AF31D51615E2BCBAA008D7EB281A8C0D0E7034D441CF750DD255D09FA5F6"
+    },
+    {
+      "path": "mortar/fallujah/basemap.webp",
+      "size": 1953252,
+      "sha256": "008AEA743A53248A0CD1BEC8BB3586211E75EFE6FB3C9E61BB247DB34D97F74C"
+    },
+    {
+      "path": "mortar/fallujah/height.png",
+      "size": 2104749,
+      "sha256": "C564F0585938D5FC39AB164EB0C883F8A9B85DBA4B7F7251BADE53D840C613C6"
+    },
+    {
+      "path": "mortar/foolsroad/basemap.webp",
+      "size": 5706568,
+      "sha256": "8D1EC81217A906183C087620781291E674EAA1715B2BE2E89C244D9EAB016F97"
+    },
+    {
+      "path": "mortar/foolsroad/height.png",
+      "size": 898480,
+      "sha256": "9E9F8F5F7F40C104DDC39FC071DDAE6D8205AC35E4B036CBDE942341806D88ED"
+    },
+    {
+      "path": "mortar/goosebay/basemap.webp",
+      "size": 4011126,
+      "sha256": "3CC3D77AE31EADD7FF19CA08E87E8A9FF9296AD04A4709D29DA0289BD4EBC767"
+    },
+    {
+      "path": "mortar/goosebay/height.png",
+      "size": 2904063,
+      "sha256": "3C0777931F7CA32817A8AE7CC5D88F7949C58F6F2FAF785939D99811BEAD66AB"
+    },
+    {
+      "path": "mortar/gorodok/basemap.webp",
+      "size": 4988278,
+      "sha256": "74932E217B85102BB8DAF863057DE4D93C29EE9E1156B80E306F88B13A5CF794"
+    },
+    {
+      "path": "mortar/gorodok/height.png",
+      "size": 4083084,
+      "sha256": "2A3749EB1027680BD79B56E9200A8AC32FD8FD8D940157ACAD951922482100ED"
+    },
+    {
+      "path": "mortar/harju/basemap.webp",
+      "size": 3404866,
+      "sha256": "D2EC2D98BF78B1F6639213CAB7EB17B09373820FDF54AE0FE4D255C97BC01FDB"
+    },
+    {
+      "path": "mortar/harju/height.png",
+      "size": 3003002,
+      "sha256": "8D59D0AF0B8F18A938D040C0676DBC1ECB34A1F638CD1A863C8F27A199011DD5"
+    },
+    {
+      "path": "mortar/jensen/basemap.webp",
+      "size": 1124430,
+      "sha256": "0F80FCD485A91C08CDA9BB970FFAD960842BA73B9A823108240AB9686C8EBF02"
+    },
+    {
+      "path": "mortar/jensen/height.png",
+      "size": 3158917,
+      "sha256": "5E99CA40F0FA58CCC1FEC689FAB5576A31F373D5F6E26D031C72E073B6FA1488"
+    },
+    {
+      "path": "mortar/kamdesh/basemap.webp",
+      "size": 4959702,
+      "sha256": "20520563584792E55D2F54DD7834609EAB17C0C5FD22581BA000238227054876"
+    },
+    {
+      "path": "mortar/kamdesh/height.png",
+      "size": 3058868,
+      "sha256": "271C29E0204C1E57732B5D9CAD766609669875EBDD3FAEE4539993984AA89E28"
+    },
+    {
+      "path": "mortar/kohat/basemap.webp",
+      "size": 2685454,
+      "sha256": "38B1A52BBE529517784B232F5E6DEA850D309DDCAD6871E19D537AD79EF13E28"
+    },
+    {
+      "path": "mortar/kohat/height.png",
+      "size": 3139278,
+      "sha256": "0BFFFB65139F0BBD7C50A8B722C4393BE52D724DBF7B26AE20E11AE3C1954FC6"
+    },
+    {
+      "path": "mortar/kokan/basemap.webp",
+      "size": 1230456,
+      "sha256": "21EF49CC7D7E1281856DC6F314AAF4C4C5887D774CEAAA01AC251C2C53775DA8"
+    },
+    {
+      "path": "mortar/kokan/height.png",
+      "size": 1384739,
+      "sha256": "E1F4F28C49EE437DBF9ADDB275B2124D6A3D44353700366F53738BB3D14D4548"
+    },
+    {
+      "path": "mortar/lashkar/basemap.webp",
+      "size": 4265030,
+      "sha256": "377F8C7E5D89A1E25B115863FC098BA0FA024B9B31601804C7EF138AC9F0BD8B"
+    },
+    {
+      "path": "mortar/lashkar/height.png",
+      "size": 5738048,
+      "sha256": "E1CA7A3FC7E743C6D26B7276BE03E4D759B2D3885886FBCC1070AAF2B2175231"
+    },
+    {
+      "path": "mortar/logar/basemap.webp",
+      "size": 2526890,
+      "sha256": "371E0CAA1FB4AEF1227C39CE8771856D0D29A3BD4D8AA9FA32428CA1DD24A652"
+    },
+    {
+      "path": "mortar/logar/height.png",
+      "size": 989964,
+      "sha256": "A8E911DAE9897A520E1FF20E6E267044455DDDDB1526813EDE89A9E50756FBBC"
+    },
+    {
+      "path": "mortar/manicouagan/basemap.webp",
+      "size": 4993982,
+      "sha256": "A6FAD76ABBD1C73C2421A14A042683F8FA8F2F5BAA0FA627B1133F2A7C76BA7B"
+    },
+    {
+      "path": "mortar/manicouagan/height.png",
+      "size": 3029086,
+      "sha256": "9FBFFA46B6BDC32774A3AF1A6840BE6DB9F03D225C37B6A97311B4DBF552CAD3"
+    },
+    {
+      "path": "mortar/mestia/basemap.webp",
+      "size": 1764050,
+      "sha256": "CE36E0C740FAADBC394DD90E282D526DDFCBE477A5E8AD4659ABC99B294451F2"
+    },
+    {
+      "path": "mortar/mestia/height.png",
+      "size": 1053383,
+      "sha256": "8DE8B25F5CA1CFB07C12EEC138FAB913324BED69752DC5076BD9475F8AE9A066"
+    },
+    {
+      "path": "mortar/mutaha/basemap.webp",
+      "size": 3198442,
+      "sha256": "ADCEEE196BDF14F2984212FAC3C34D71568F937DEF4B060E7670629F7F6DE07E"
+    },
+    {
+      "path": "mortar/mutaha/height.png",
+      "size": 1703206,
+      "sha256": "43A224931D43E2CE3C30C8EEB1E9108D4BD06F9670D96CD5780A04C232A2FEE4"
+    },
+    {
+      "path": "mortar/narva/basemap.webp",
+      "size": 2066290,
+      "sha256": "3CB0B784170DAB710F1B80D6D377D3D44A8B1CC4641FD729D1C92E9819CCF0AE"
+    },
+    {
+      "path": "mortar/narva/height.png",
+      "size": 1597887,
+      "sha256": "87C29DCFC5C7D698C2B57E69A1B65F667F004AEC66C7F8C5E45E101DEE3FF647"
+    },
+    {
+      "path": "mortar/oskil/basemap.webp",
+      "size": 10344732,
+      "sha256": "67D332CAD7BFE130DDD8054CB94A854827E5C9CA4B854F3186A6C5075308C832"
+    },
+    {
+      "path": "mortar/oskil/height.png",
+      "size": 2232487,
+      "sha256": "F298BA43365424EF013A199514078990C81C52D1964D6EAA7542C2241052B23A"
+    },
+    {
+      "path": "mortar/pacific/basemap.webp",
+      "size": 513884,
+      "sha256": "810263758036557C6536D0C7D50EE9310B1A74A5544257FF6C7F58A1B204BF7E"
+    },
+    {
+      "path": "mortar/pacific/height.png",
+      "size": 3119800,
+      "sha256": "A413130C01ECEC290A63362026312B0AF35BD0009C73C9AFEA17A6A733BC06D7"
+    },
+    {
+      "path": "mortar/sanxian/basemap.webp",
+      "size": 1037840,
+      "sha256": "39D89414CB4D302AA822D8EB593FECF78FFB22DC5E29C74713AEF2420E0358E7"
+    },
+    {
+      "path": "mortar/sanxian/height.png",
+      "size": 2231972,
+      "sha256": "99611D9EAF21E531A90CF249417FCAE4ABEB216AEF28FA7C249A759EAAC7EA50"
+    },
+    {
+      "path": "mortar/skorpo/basemap.webp",
+      "size": 2037506,
+      "sha256": "935AEDDA8FF242D5DAF0F1041136674E71F3025463F92A5EB707E818281AB8F5"
+    },
+    {
+      "path": "mortar/skorpo/height.png",
+      "size": 2904337,
+      "sha256": "8963206552A42ACBEC988F6B29C8B45FC80055A640FDB3E85F8B2E40157EBD9A"
+    },
+    {
+      "path": "mortar/sumari/basemap.webp",
+      "size": 1588722,
+      "sha256": "5A9F89A86317D84B5F22B3B563C00EEBFD304D17B95A10DFB864A56FEE1A25CF"
+    },
+    {
+      "path": "mortar/sumari/height.png",
+      "size": 326283,
+      "sha256": "2425DAE65A7EF515473227C53DD9C47EF10671177379886343FD209B147311E6"
+    },
+    {
+      "path": "mortar/tallil/basemap.webp",
+      "size": 1876758,
+      "sha256": "BA6C53FBB36445676EDAF3932DB5DDA3E8B51387BE8322FD8CE0771408AB8A39"
+    },
+    {
+      "path": "mortar/tallil/height.png",
+      "size": 4164103,
+      "sha256": "A30250191468340D45DA345BF3297749E3705519CD224C88F3F5E2C81CA01495"
+    },
+    {
+      "path": "mortar/yehorivka/basemap.webp",
+      "size": 3709234,
+      "sha256": "D59DC7AE0B813578022C71AC4AFF6474D5A69560B527C0E4C9033CBB89DF4385"
+    },
+    {
+      "path": "mortar/yehorivka/height.png",
+      "size": 6008933,
+      "sha256": "64083A1B9CF1D6389566FCE64166AB6D9A716C795DEDC82A0F2376F7632355E7"
+    },
+    {
+      "path": "mortar/albasrah/h16/2m/albasrah.heightmap16.png",
+      "size": 4565917,
+      "sha256": "73345EEE12A61CD10C5C66AC65FA3F6B4B64354EB47A79C24F8E7F05BEA273B4"
+    },
+    {
+      "path": "mortar/anvil/h16/2m/anvil.heightmap16.png",
+      "size": 3281378,
+      "sha256": "9DB5F35E5509CC4083E8BD16A72E75E9C827DE561E5505FFCA225AE30C054F8C"
+    },
+    {
+      "path": "mortar/belaya/h16/2m/belaya.heightmap16.png",
+      "size": 5046276,
+      "sha256": "46DA50DB5717A50C6A8F1D9074D45CA629CBD1B1398959B4E0F157D8BB1E8766"
+    },
+    {
+      "path": "mortar/blackcoast/h16/2m/blackcoast.heightmap16.png",
+      "size": 5436989,
+      "sha256": "62C85DB40BE60CA7780CB5F3571753E6CA9B15C486499346C3394C6FC11477EF"
+    },
+    {
+      "path": "mortar/chora/h16/2m/chora.heightmap16.png",
+      "size": 2624671,
+      "sha256": "CA2886F98046C9791172CBDADA14D2E5E14B447501A6FDE2595442E8F2FAC78B"
+    },
+    {
+      "path": "mortar/fallujah/h16/2m/fallujah.heightmap16.png",
+      "size": 2563346,
+      "sha256": "04E7A8654280D2B5585969EB5FC36ACC24D3692E52BBB86E60A5A7D9548B5FC5"
+    },
+    {
+      "path": "mortar/foolsroad/h16/2m/foolsroad.heightmap16.png",
+      "size": 1169216,
+      "sha256": "FCB879A2E23BD7C7A04070B4A24F191DCD67354ED1244FFBA09475071FA0D47F"
+    },
+    {
+      "path": "mortar/goosebay/h16/2m/goosebay.heightmap16.png",
+      "size": 4533763,
+      "sha256": "F64CF8378C556B0ABEC0EA67B19DC7E55941F4C4BEFC8EA92290396723DAAAE3"
+    },
+    {
+      "path": "mortar/gorodok/h16/2m/gorodok.heightmap16.png",
+      "size": 5143930,
+      "sha256": "BB5CBA32A3F3DDC9B2E759345C1DBA685F51510837AB8018B3C92F891DAE845F"
+    },
+    {
+      "path": "mortar/harju/h16/2m/harju.heightmap16.png",
+      "size": 4716216,
+      "sha256": "7B608E2C3A0610C4AD1671D76CCC38F39BAFC496F1130A9A80C75741E7ACF722"
+    },
+    {
+      "path": "mortar/jensen/h16/2m/jensen.heightmap16.png",
+      "size": 5303688,
+      "sha256": "17AFA1E34F4C4ED939EA5AEF1BE38BC6C650B5E494685E00BEBD0CCC85FE1C93"
+    },
+    {
+      "path": "mortar/kamdesh/h16/2m/kamdesh.heightmap16.png",
+      "size": 5294543,
+      "sha256": "CEF9C60FB73709E2042527D0DB14BF7561710F9BA40451ABADA8C37C56A0B381"
+    },
+    {
+      "path": "mortar/kohat/h16/2m/kohat.heightmap16.png",
+      "size": 5465004,
+      "sha256": "995F3A6BE0D1A021E7A5954AC39A1720EDE7D2B23946BB85AEA0B9435052F49E"
+    },
+    {
+      "path": "mortar/kokan/h16/2m/kokan.heightmap16.png",
+      "size": 1835093,
+      "sha256": "842B9902A20006DB447D6A67D8809EBF12BF0B97DCDB58C0E56469BF8B972EA4"
+    },
+    {
+      "path": "mortar/lashkar/h16/2m/lashkar.heightmap16.png",
+      "size": 6410649,
+      "sha256": "BC177BB072BFA8DCDD1A18141A6E539768C6D3EBAEDDFF108E2F1820BD371C4D"
+    },
+    {
+      "path": "mortar/logar/h16/2m/logar.heightmap16.png",
+      "size": 1154845,
+      "sha256": "87B8AAFBC8507620CE3786D06051CF3D8D9A75A5BD6CBFF37AD6F59B1476DE5A"
+    },
+    {
+      "path": "mortar/manicouagan/h16/2m/manicouagan.heightmap16.png",
+      "size": 4980664,
+      "sha256": "BA33CF9B23D256B7A1259106D8F6A85DDC2C46F80B3CDD87ADCD5F2700CD685A"
+    },
+    {
+      "path": "mortar/mestia/h16/2m/mestia.heightmap16.png",
+      "size": 1717987,
+      "sha256": "60B8CD473F73C42F22FC540DFB508A9EDDE54688B9EBD56AE1862814ED8FB7F9"
+    },
+    {
+      "path": "mortar/mutaha/h16/2m/mutaha.heightmap16.png",
+      "size": 2245731,
+      "sha256": "AFC3A1350594B950D083ACB68741D69A8FB2A837E466A841CEA1EF945E10E05A"
+    },
+    {
+      "path": "mortar/narva/h16/2m/narva.heightmap16.png",
+      "size": 2504386,
+      "sha256": "44D5C14E27772E1D02E7AAD21FC295AC7FAC55C1B90441EAD9D1F78478481A8F"
+    },
+    {
+      "path": "mortar/oskil/h16/2m/oskil.heightmap16.png",
+      "size": 5321059,
+      "sha256": "5C4E72AF1B2DC5926AD00972332C9B5DE8FFD53A2AE8CD216D1205746A680428"
+    },
+    {
+      "path": "mortar/pacific/h16/2m/pacific.heightmap16.png",
+      "size": 5253207,
+      "sha256": "85D71CC8C2C9FE30981BCDEEBEB1D61536B4A9142A242533D3A442F3BAF6B991"
+    },
+    {
+      "path": "mortar/sanxian/h16/2m/sanxian.heightmap16.png",
+      "size": 2497694,
+      "sha256": "E86B9D69EB42DEB13264D2C1AA08C815BB9BF69A19EFAE6B3DCA4E7AD6D40500"
+    },
+    {
+      "path": "mortar/skorpo/h16/2m/skorpo.heightmap16.png",
+      "size": 7092995,
+      "sha256": "DBA7B32346D7F57C22C6C1D4A39D9B3668F33603F2809850188A64B89139E223"
+    },
+    {
+      "path": "mortar/sumari/h16/2m/sumari.heightmap16.png",
+      "size": 511969,
+      "sha256": "9D7416056B144BBBB90D733F1E3AD26A9AAEAE6A696D5189935726159E080A08"
+    },
+    {
+      "path": "mortar/tallil/h16/2m/tallil.heightmap16.png",
+      "size": 6500392,
+      "sha256": "5EC8AC4D003ECE8289347EFBFE24698FCF9B4697575EB793E8FA24B2E0FCA856"
+    },
+    {
+      "path": "mortar/yehorivka/h16/2m/yehorivka_t00.heightmap16.png",
+      "size": 3101284,
+      "sha256": "F5288528E9327DB64B0A8A4BDCDA6F27F66656444EB80A2FD000011E2B637A46"
+    },
+    {
+      "path": "mortar/yehorivka/h16/2m/yehorivka_t01.heightmap16.png",
+      "size": 2974580,
+      "sha256": "4F83CA87ECE6C489F5FF41B2AEF32E5540DA0F5B1B949C4BCD4402B97C5FCA9B"
+    },
+    {
+      "path": "mortar/yehorivka/h16/2m/yehorivka_t10.heightmap16.png",
+      "size": 2961349,
+      "sha256": "B6FEA8991CBB61AA0D6DADB216B520ABCB36BF51D31918C5D1B07BFBC45348C3"
+    },
+    {
+      "path": "mortar/yehorivka/h16/2m/yehorivka_t11.heightmap16.png",
+      "size": 3011795,
+      "sha256": "AC2F23ED3A6D4743B8D4D4A37A6FF3A99ABECFDE050A5DABE9F3FF711D0E4242"
+    }
+  ],
+  "maps": [
+    "albasrah",
+    "anvil",
+    "belaya",
+    "blackcoast",
+    "chora",
+    "fallujah",
+    "foolsroad",
+    "goosebay",
+    "gorodok",
+    "harju",
+    "jensen",
+    "kamdesh",
+    "kohat",
+    "kokan",
+    "lashkar",
+    "logar",
+    "manicouagan",
+    "mestia",
+    "mutaha",
+    "narva",
+    "oskil",
+    "pacific",
+    "sanxian",
+    "skorpo",
+    "sumari",
+    "tallil",
+    "yehorivka"
+  ]
+}
